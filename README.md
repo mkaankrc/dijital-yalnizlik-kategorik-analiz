@@ -76,4 +76,3 @@ Bu proje yalnızca istatistiksel testlerin koşturulmasından ibaret değildir; 
 - **Emine Ebrar Kurtoğlu** — Hacettepe Üniversitesi, İstatistik Bölümü
 ```[cite: 143, 144, 145, 146, 147, 149, 150, 151, 153, 157, 161, 163, 164, 167, 168, 169, 170, 171, 173, 174]
 
-Bunun aynı havada İngilizce versiyonunu da istersen hemen çıkarayım.
